@@ -16,6 +16,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 RAW, VO, PAGES, OUT = sys.argv[1:5]
+MUSIC = sys.argv[5] if len(sys.argv) > 5 else None  # music-only mode: no voice, captions stay on screen
 FPS = 24
 W, H = 1080, 1920
 FONT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "keepsake-split", "fonts")
@@ -94,6 +95,12 @@ def encode(frames_fn, n, audio_filter, inputs, out):
     assert p.returncode == 0
 
 
+def music_mix(total, room_vol=0.15):
+    """Input 1 = music bed, input 2 = Omni room sound."""
+    return (f"[1:a]atrim=0:{total},asetpts=PTS-STARTPTS,volume=0.85,afade=t=in:d=0.3,afade=t=out:st={total-0.8}:d=0.8[m];"
+            f"[2:a]volume={room_vol},apad,atrim=0:{total}[room];[m][room]amix=inputs=2:normalize=0,atrim=0:{total}[aout]")
+
+
 def vo_mix(segments, total, room_vol=0.18):
     """segments: (src_start, src_end, place_at) of the VO (input 1); room sound = input 2."""
     parts, labels = [], []
@@ -136,6 +143,10 @@ def build_keepsake():
         end_card(img, t, 12.3, "The Keepsake Journal 2027", "Your name on the cover · Link in bio", burg, ink)
         return np.asarray(img.convert("RGB"))
 
+    if MUSIC:
+        encode(frame, n, music_mix(total), [MUSIC, os.path.join(RAW, "keepsake_reel_omni12.mp4")],
+               os.path.join(OUT, "keepsake_reel_ad_9x16_music.mp4"))
+        return
     encode(frame, n, vo_mix(seg, total), [os.path.join(VO, "k_vo.mp3"), os.path.join(RAW, "keepsake_reel_omni12.mp4")],
            os.path.join(OUT, "keepsake_reel_ad_9x16.mp4"))
 
@@ -190,7 +201,7 @@ def build_budget():
     off = {0: 0.2, 1: 2.7 - 1.87, 2: 5.1 - 4.17, 3: 7.9 - 6.86, 4: 9.9 - 8.52}
     subs_src = [
         (0.0, 1.87, "Stop budgeting in your head.", 0),
-        (1.87, 2.65, "Hate budgeting?", 1), (2.65, 4.17, "Save $10, color one in.", 1),
+        (1.87, 4.17, "Hate budgeting? Save $10, color one in.", 1),
         (4.17, 5.55, "12 savings challenges.", 2), (5.55, 6.86, "A spreadsheet. An app.", 2),
         (6.86, 8.52, "All dated for 2027.", 3),
         (8.52, 11.1, "One box at a time.", 4),
@@ -223,6 +234,14 @@ def build_budget():
         end_card(img, t, 12.0, "The 2027 Budget Reset", "Savings pages, sheet and app · Link in bio", green, ink)
         return np.asarray(img.convert("RGB"))
 
+    raw = os.path.join(RAW, "budget_reel_omni12.mp4")
+    if MUSIC:
+        af = (f"[2:a]atrim=0:{A_end},asetpts=PTS-STARTPTS,volume=0.15[r1];"
+              f"[2:a]atrim={D_src0},asetpts=PTS-STARTPTS,volume=0.15,adelay={int(C_end*1000)}|{int(C_end*1000)}[r2];"
+              f"[1:a]atrim=0:{total},asetpts=PTS-STARTPTS,volume=0.85,afade=t=in:d=0.3,afade=t=out:st={total-0.8}:d=0.8[m];"
+              f"[m][r1][r2]amix=inputs=3:normalize=0,atrim=0:{total}[aout]")
+        encode(frame, n, af, [MUSIC, raw], os.path.join(OUT, "budget_reset_reel_ad_9x16_music.mp4"))
+        return
     # room sound: Omni audio for 0-2.6 and from 7.6 (Omni 7.8+); silent during the real-page close-ups
     raw = os.path.join(RAW, "budget_reel_omni12.mp4")
     af = vo_mix(seg, total, room_vol=0.0)
