@@ -33,3 +33,22 @@ Only the burned-in subtitles and the end card logo/URL. No price, no CTA button 
 - Personality: the printed characters talk back, so a page tour becomes a sketch.
 - One problem per beat (forgetting things, big goals, never finishing a planner) answered by a specific page.
 - Weakness for an ad: 2 minutes and 16:9. For 10-15 s 9:16 Shorts/Reels, keep one beat: hook line, 2-3 real page flips, one payoff line, product + URL.
+
+## Skill pass: ew-instagram-research (2026-12-15)
+
+Outlier multiple: UNAVAILABLE. The post shows no view count, yt-dlp can't list the account's reels without a login, and Claude in Chrome was not connected, so I could not get the account's median. 124 likes / 2 comments is the only data. Sample size is one reel: everything below is a read of the format, not evidence it performs. Confidence low. swipe.py / hookscore.py are not on this PC, so hooks were scored by hand.
+
+| Beat | Line (verbatim-ish) | Formula (ew-instagram-reels id) | Hand read |
+|---|---|---|---|
+| 0:00 hook | "Hi, I'm Bhaghya. Welcome to my 2027 Desk Collection." | 24 The Reveal (weak) | Breaks our rules: greeting/setup first, no number, any shop could say it. Saved only by motion in frame 1 (hand lifts the planner). |
+| 0:07 | Cartoon: "Planner? You've never [used one] in your life." / "True, but this one's different. Undated..." | 12 The Objection | The strongest beat. Objection said by the product's own character, answered by one real feature. |
+| 0:26 | "Important tasks? Like what?" / "meetings, calls... washing your hair" | 16 Verbatim Question + joke | Specific, funny list = relatable. |
+| 0:46 | "One of them is my favourite" | 11 Numbered With A Favourite (no number) | Soft. |
+| 1:32 | "Discipline or the joy of ticking off boxes? Can't it be both?" | 22 Contrarian Flip | Good demo line over a pencil ticking the tracker. |
+| 1:53 | "Free pocket comic for the first 200 orders" | 19 Deadline (quantity) | The only offer; comes at 1:53, far too late for an ad. |
+
+Structure: no on-screen hook card (only subtitles), first frame moves, the promise is spread over 2 minutes, the ask is at the very end, 16:9. Against our Reel shape (hook 0-2 s, stake by 7 s, beat <=4 s, payoff + ask in last 3 s) it fails on hook, length and ask, and passes on demo and frame changes (cut every 2-4 s).
+
+What to copy (the formula, not the video): top-down real hands on a gingham/flat-lay table + an objection voiced as if by the buyer, answered by one real page, then a cut to a close-up of that page.
+
+Top 3 formulas for EW's 10-15 s ads: 12 The Objection, 18 Cold Open Demo, 22 Contrarian Flip. Each goes to ew-instagram-reels with a true product detail before any prompt is written.
