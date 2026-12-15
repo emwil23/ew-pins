@@ -1,7 +1,7 @@
 # Two vertical ads for Instagram Reels + YouTube Shorts (Dec 15, 2026)
 
 Products: The Keepsake Journal 2027, and the 2027 Budget Reset Bundle.
-Video: Google Flow, **Omni 1.2**, one take each, 15 s clip trimmed to about 13 s in the edit.
+Video: Google Flow, **Omni 1.2**, one take each, 13 s clips (96 credits total, Emmanuel approved Dec 15).
 Reference reel: @awkwerrrrd, instagram.com/p/Dfb1p2XAX9K (frames + notes: ew-pins branch `claude/project-thread-84vakx`, folder `ig-ref-Dfb1p2XAX9K/`).
 
 ## What we took from the reference reel (format only, not the video)
@@ -23,7 +23,7 @@ Reference reel: @awkwerrrrd, instagram.com/p/Dfb1p2XAX9K (frames + notes: ew-pin
 ```
 Model: Omni 1.2 (video)
 Aspect ratio: 9:16 vertical
-Length: 15 seconds
+Length: 13 seconds
 Outputs: exactly 1 per video, no variations
 Quality: 720p
 
@@ -43,14 +43,14 @@ Attach these reference images first (from refs/):
 ### PROMPT A: Keepsake Journal 2027
 
 ```
-Vertical 9:16 overhead product video, 15 seconds, filmed straight down from directly above (top-down flat lay), like a real phone video from a small stationery shop. Set: a pale butter-yellow and white gingham tablecloth, warm natural window light from the left, soft real shadows. Props only at the edges of the frame: a round woven cork coaster, a white ceramic mug of tea, the corner of a wicker basket, a small pad of pink sticky notes, a sprig of pine. Hands: one woman's hands, light-medium skin, short nude nail polish, one thin gold ring, cream knit sweater cuffs. Her face never appears.
+Vertical 9:16 overhead product video, 13 seconds, filmed straight down from directly above (top-down flat lay), like a real phone video from a small stationery shop. Set: a pale butter-yellow and white gingham tablecloth, warm natural window light from the left, soft real shadows. Props only at the edges of the frame: a round woven cork coaster, a white ceramic mug of tea, the corner of a wicker basket, a small pad of pink sticky notes, a sprig of pine. Hands: one woman's hands, light-medium skin, short nude nail polish, one thin gold ring, cream knit sweater cuffs. Her face never appears.
 
 The product is the hardcover journal in <K1>: deep burgundy cover with a cream floral border. Keep the cover exactly as in <K1>. The inside pages look exactly like <K2> (weekly spread) and <K3> (adventures and Memories spread). Don't invent, change or add any text, letters or logos anywhere.
 
 0-2.5 s: Wide top-down shot. The table is empty for a split second, then her right hand slides the closed journal from <K1> into the center of the frame and taps the cover twice.
 2.5-6 s: She opens the journal flat to the weekly spread from <K2> and smooths both pages with her palms. The camera slowly pushes in a little.
 6-9 s: Cut to a closer top-down shot. She flips a few pages forward to the spread from <K3> and writes a short line on the right-hand page with a black fine-liner pen. Show the pen moving. The handwriting is small and can't be read.
-9-15 s: Cut back to the wide top-down shot. She closes the journal, squares it to the camera, rests her hands on either side for a moment, then lifts both hands out of frame. Hold on the cover, still and centered, for the last 3 seconds.
+9-13 s: Cut back to the wide top-down shot. She closes the journal, squares it to the camera, rests her hands on either side for a moment, then lifts both hands out of frame. Hold on the cover, still and centered, for the last 1 second.
 
 Camera: locked-off overhead with a slight natural handheld feel. Sharp focus on the journal, true-to-life color. The only camera move is the gentle push-in at 2.5-6 s.
 Audio: room sound only: the soft thump of the book on the table, pages turning, a pen scratching on paper. No voice, no speech, no music.
@@ -60,7 +60,7 @@ Avoid: any on-screen text, subtitles, captions, logos or watermarks; a face; ext
 ### PROMPT B: 2027 Budget Reset Bundle
 
 ```
-Vertical 9:16 overhead product video, 15 seconds, filmed straight down from directly above (top-down flat lay), like a real phone video from a small stationery shop. Set: a pale butter-yellow and white gingham tablecloth, warm natural window light from the left, soft real shadows. Props only at the edges of the frame: a round woven cork coaster, a white ceramic mug of coffee, a small white calculator, a glass jar of colored pencils, a small pad of pink sticky notes. Hands: one woman's hands, light-medium skin, short nude nail polish, one thin gold ring, cream knit sweater cuffs. Her face never appears.
+Vertical 9:16 overhead product video, 13 seconds, filmed straight down from directly above (top-down flat lay), like a real phone video from a small stationery shop. Set: a pale butter-yellow and white gingham tablecloth, warm natural window light from the left, soft real shadows. Props only at the edges of the frame: a round woven cork coaster, a white ceramic mug of coffee, a small white calculator, a glass jar of colored pencils, a small pad of pink sticky notes. Hands: one woman's hands, light-medium skin, short nude nail polish, one thin gold ring, cream knit sweater cuffs. Her face never appears.
 
 The products are US Letter printed pages that look exactly like <B1> (100 envelopes grid) and <B2> ($1,000 savings circles), and an iPad showing the page in <B3>. Keep the layouts exactly as the references. Don't invent, change or add any text, numbers, letters or logos anywhere.
 
@@ -68,7 +68,7 @@ The products are US Letter printed pages that look exactly like <B1> (100 envelo
 3-5.5 s: Cut to the page from <B2>. She colors in one circle sage green with quick, neat strokes. Three circles are already filled.
 5.5-8 s: Cut to a wide top-down shot. She fans out a small stack of five or six printed savings pages across the table, like a hand of cards. Each page has a different simple grid, all in the same cream, pink and sage style as <B1> and <B2>.
 8-10 s: Her left hand slides the iPad from <B3> into the frame next to the pages, screen facing up and lit.
-10-15 s: Same wide shot. She sets the pencil down neatly across the top page, rests her hand for a moment, then lifts both hands out of frame. Hold the finished flat lay, still, for the last 3 seconds.
+10-13 s: Same wide shot. She sets the pencil down neatly across the top page, rests her hand for a moment, then lifts both hands out of frame. Hold the finished flat lay, still, for the last 1 second.
 
 Camera: locked-off overhead with a slight natural handheld feel. Sharp focus on the paper, true-to-life color.
 Audio: room sound only: pencil on paper, the soft shuffle of pages, the iPad touching the table. No voice, no speech, no music.
