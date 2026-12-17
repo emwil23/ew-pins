@@ -1,0 +1,58 @@
+[
+ {
+  "platforms": [
+   "youtube",
+   "instagram"
+  ],
+  "kind": "video",
+  "media_url": "https://raw.githubusercontent.com/emwil23/ew-pins/1b1b4c0e40609125ce7dbb8a40de33f5cd6130d1/social/reels-2026-12-17-keepsake/final/r1_camera_roll_2027.mp4",
+  "publish_at": "2026-12-26T12:00:00-05:00",
+  "caption": "Memory journal idea for 2027: keep one memory every month. That's all it takes.\n\nThis 2027 journal gives every month its own Memories page. Tape in a photo. A ticket. One line about the day you don't want to lose.\n\nBy December you'll have a memory journal you can actually hold, not 4,000 photos you'll never scroll back to.\n\nSave this for January 1. The Keepsake Journal 2027 is linked in bio.\n\nVideo made with AI from our real product pages.\n\n#memoryjournal #memorykeeping #2027journal #journalflipthrough #keepsakejournal",
+  "link": "https://ew-studio.store/keepsake-journal?utm_source=facebook&utm_medium=organic&utm_campaign=reels-dec26&utm_content=reel09",
+  "ai_generated": true,
+  "youtube": {
+   "title": "Memory Journal Ideas 2027: One Memory Every Month (Journal Flip Through) #shorts",
+   "description": "Memory journal idea for 2027: keep one memory every month. This 2027 journal gives every month its own Memories page, so you tape in a photo or a ticket and write one line about the day. By December you have a whole year you can hold, not thousands of photos you'll never scroll back to. A quick journal flip through of the Keepsake Journal 2027.\n\nThe Keepsake Journal 2027: https://ew-studio.store/keepsake-journal?utm_source=youtube&utm_medium=organic&utm_campaign=reels-dec26&utm_content=reel09\n\nVideo made with AI from our real product pages.\n\n#shorts #memoryjournal #journaling",
+   "tags": [
+    "memory journal",
+    "memory journal ideas",
+    "memory keeping",
+    "2027 journal",
+    "journal flip through",
+    "journal with me",
+    "monthly memory journal",
+    "journaling ideas",
+    "keepsake journal",
+    "photo journal",
+    "new year journal",
+    "memory book",
+    "gift for mom",
+    "EW Studio"
+   ],
+   "category": "Howto & Style",
+   "made_for_kids": false
+  },
+  "instagram": {
+   "share_to_feed": true,
+   "thumb_offset_ms": 9000
+  },
+  "idempotency_key": "reels-dec26-09-r1-camera-roll-2027-yt-ig",
+  "confirm": true
+ },
+ {
+  "platforms": [
+   "facebook"
+  ],
+  "kind": "video",
+  "media_url": "https://raw.githubusercontent.com/emwil23/ew-pins/1b1b4c0e40609125ce7dbb8a40de33f5cd6130d1/social/reels-2026-12-17-keepsake/final/r1_camera_roll_2027.mp4",
+  "publish_at": "2026-12-26T12:00:00-05:00",
+  "caption": "Memory journal idea for 2027: keep one memory every month. That's all it takes.\n\nThis 2027 journal gives every month its own Memories page. Tape in a photo. A ticket. One line about the day you don't want to lose. By December you'll have a memory journal you can actually hold, not 4,000 photos you'll never scroll back to.\n\nSee the Keepsake Journal 2027: https://ew-studio.store/keepsake-journal?utm_source=facebook&utm_medium=organic&utm_campaign=reels-dec26&utm_content=reel09\n\nVideo made with AI from our real product pages.\n\n#memoryjournal #2027journal",
+  "link": "https://ew-studio.store/keepsake-journal?utm_source=facebook&utm_medium=organic&utm_campaign=reels-dec26&utm_content=reel09",
+  "ai_generated": true,
+  "facebook": {
+   "title": "Memory Journal Ideas 2027: One Memory Every Month"
+  },
+  "idempotency_key": "reels-dec26-09-r1-camera-roll-2027-fb",
+  "confirm": true
+ }
+]
